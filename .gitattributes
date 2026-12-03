@@ -1,0 +1,2 @@
+owpengram-server filter=lfs diff=lfs merge=lfs -text
+owpengram-admin-panel filter=lfs diff=lfs merge=lfs -text
